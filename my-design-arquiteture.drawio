@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Diagrama de Arquitetura" id="iYZmUERCs81FLSQyfCzb">
-    <mxGraphModel dx="4820" dy="4440" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2410" dy="2770" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -329,7 +329,7 @@
           <mxGeometry height="101" width="116.7" x="3013.4" y="1407" as="geometry" />
         </mxCell>
         <mxCell id="hMyQigf536JSJ433Jqcx-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="523.56" width="244" x="3310" y="1026.44" as="geometry" />
+          <mxGeometry height="523.56" width="302.5" x="3290" y="1026.44" as="geometry" />
         </mxCell>
         <mxCell id="hMyQigf536JSJ433Jqcx-52" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;h1&gt;EVENT LAYER&lt;/h1&gt;" vertex="1">
           <mxGeometry height="30" width="230" x="3319" y="1046.44" as="geometry" />
