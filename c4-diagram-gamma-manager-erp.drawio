@@ -1,6 +1,6 @@
 <mxfile host="Electron" pages="4">
   <diagram id="eQJZfKUVhLo4yw98Trm1" name="Level 1 - Context">
-    <mxGraphModel dx="1406" dy="486" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1929" dy="409" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -397,8 +397,8 @@
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="cVW6v6L8AH0GykxW23JD" name="Class Diagram">
-    <mxGraphModel dx="1013" dy="850" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+  <diagram id="cVW6v6L8AH0GykxW23JD" name="Level 4 - Class Diagram">
+    <mxGraphModel dx="1911" dy="708" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -412,7 +412,7 @@
           <mxGeometry height="30" width="165" x="107.5" y="140" as="geometry" />
         </mxCell>
         <mxCell id="AOcxRnsjRBFBCR8B1vUO-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6FFCC;" value="" vertex="1">
-          <mxGeometry height="420" width="234" x="350" y="140" as="geometry" />
+          <mxGeometry height="450" width="234" x="350" y="140" as="geometry" />
         </mxCell>
         <mxCell id="AOcxRnsjRBFBCR8B1vUO-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Bounded Context: Customer&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="182.5" x="375.75" y="140" as="geometry" />
@@ -427,31 +427,31 @@
           <mxGeometry height="140" width="160" x="387" y="190" as="geometry" />
         </mxCell>
         <mxCell id="AOcxRnsjRBFBCR8B1vUO-13" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;CustomerId&lt;/b&gt;&lt;br&gt;&amp;lt;&amp;lt;Value Object&amp;gt;&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ value: UUID&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="80" width="160" x="387" y="340" as="geometry" />
+          <mxGeometry height="80" width="160" x="387" y="350" as="geometry" />
         </mxCell>
         <mxCell id="AOcxRnsjRBFBCR8B1vUO-14" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;ContactInfo&lt;/b&gt;&lt;br&gt;&amp;lt;&amp;lt;Value Object&amp;gt;&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ phone: String&lt;br&gt;+ email: String&lt;br&gt;+ optionalNotes: String&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="110" width="160" x="387" y="430" as="geometry" />
+          <mxGeometry height="110" width="160" x="387" y="460" as="geometry" />
         </mxCell>
         <mxCell id="AOcxRnsjRBFBCR8B1vUO-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#CCE5FF;" value="" vertex="1">
-          <mxGeometry height="430" width="450" x="640" y="140" as="geometry" />
+          <mxGeometry height="430" width="450" x="107.5" y="660" as="geometry" />
         </mxCell>
         <mxCell id="AOcxRnsjRBFBCR8B1vUO-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Bounded Context: Sales&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="165" x="782.5" y="140" as="geometry" />
+          <mxGeometry height="30" width="165" x="250" y="660" as="geometry" />
         </mxCell>
         <mxCell id="AOcxRnsjRBFBCR8B1vUO-17" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Sale&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&amp;lt;&amp;lt;Aggregate Root&amp;gt;&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ id: SaleId&lt;br&gt;+ customerId: CustomerId&lt;br&gt;+ status: SaleStatus&lt;br&gt;+ lines: List&amp;lt;SaleLine&amp;gt;&amp;gt;&lt;br&gt;+ subtotal: Money&lt;br&gt;+ discount: Money&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ total: Money&lt;br&gt;+ confirmedAt: Instant&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="190" width="160" x="670" y="190" as="geometry" />
+          <mxGeometry height="190" width="160" x="137.5" y="710" as="geometry" />
         </mxCell>
         <mxCell id="AOcxRnsjRBFBCR8B1vUO-18" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;Money&lt;/b&gt;&lt;br&gt;&amp;lt;&amp;lt;Value Object&amp;gt;&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ amount: BigDecimal&lt;br&gt;+ currency: String&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
           <mxGeometry height="100" width="160" x="110" y="470" as="geometry" />
         </mxCell>
         <mxCell id="AOcxRnsjRBFBCR8B1vUO-19" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;SaleLine&lt;/b&gt;&lt;br&gt;&amp;lt;&amp;lt;Entity&amp;gt;&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ lineNumber: Int&lt;br&gt;+ productId: ProductId&lt;br&gt;+ productNameSnapshot: String&lt;br&gt;+ quantity: Int&lt;br&gt;+ unitPrice: Money&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="140" width="182.5" x="663.75" y="400" as="geometry" />
+          <mxGeometry height="140" width="182.5" x="131.25" y="920" as="geometry" />
         </mxCell>
         <mxCell id="AOcxRnsjRBFBCR8B1vUO-20" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;SaleId&lt;/b&gt;&lt;br&gt;&amp;lt;&amp;lt;Value Object&amp;gt;&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ value: UUID&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="80" width="160" x="870" y="190" as="geometry" />
+          <mxGeometry height="80" width="160" x="337.5" y="710" as="geometry" />
         </mxCell>
         <mxCell id="AOcxRnsjRBFBCR8B1vUO-26" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;SaleStatus&lt;/b&gt;&lt;br&gt;&amp;lt;&amp;lt;Enum&amp;gt;&amp;gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- DRAFT&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- CONFIRMED&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- CANCELLED&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
-          <mxGeometry height="110" width="160" x="870" y="300" as="geometry" />
+          <mxGeometry height="110" width="160" x="337.5" y="820" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
